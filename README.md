@@ -44,18 +44,11 @@ FRAUD DETECTION USING AUTOENCODERS/
 │   └── creditcard.csv
 │
 ├── screenshots/
-│   ├── dashboard.png
-│   ├── dataset.png
-│   ├── fraud_results.png
-│   ├── pie_chart.png
-│   ├── error_graph.png
-│   └── confusion_matrix.png
 │
 ├── app.py
 ├── eda.py
 ├── train.py
 ├── requirements.txt
-├── .gitignore
 └── README.md
 ```
 
@@ -63,8 +56,7 @@ FRAUD DETECTION USING AUTOENCODERS/
 
 The project uses the Credit Card Fraud Detection dataset from Kaggle.
 
-**Dataset Source:**  
-https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud
+Dataset source: https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud
 
 The dataset contains transaction information, including 28 anonymized features, transaction amount, time, and a class label.
 
@@ -128,29 +120,29 @@ Open the local URL displayed in the terminal to access the dashboard.
 
 ## Screenshots
 
-### 1. Streamlit Dashboard
+### Dashboard
 
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](dashboard.png)
 
-### 2. Dataset Preview
+### Dataset Preview
 
-![Dataset](screenshots/dataset.png)
+![Dataset](dataset.png)
 
-### 3. Fraud Detection Results
+### Fraud Detection Results
 
-![Fraud Results](screenshots/fraud_results.png)
+![Fraud Results](fraud_results.png)
 
-### 4. Prediction Distribution
+### Prediction Distribution
 
-![Pie Chart](screenshots/pie_chart.png)
+![Pie Chart](pie_chart.png)
 
-### 5. Reconstruction Error Graph
+### Reconstruction Error Graph
 
-![Error Graph](screenshots/error_graph.png)
+![Error Graph](error_graph.png)
 
-### 6. Confusion Matrix
+### Confusion Matrix
 
-![Confusion Matrix](screenshots/confusion_matrix.png)
+![Confusion Matrix](confusion_matrix.png)
 
 ## Important Note
 
@@ -168,6 +160,6 @@ Evaluation metrics depend on the dataset and the evaluation procedure.
 
 ## Author
 
-**GURRAM SURYA RUSHIMITA**
+Developed as a Machine Learning project using Python and Deep Learning.
 
-Machine Learning Project | Python | Deep Learning
+**GURRAM SURYA RUSHIMITA**

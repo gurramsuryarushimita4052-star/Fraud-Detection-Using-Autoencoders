@@ -50,7 +50,7 @@ Fraud-Detection-Using-Autoencoders/
 └── confusion_matrix.png
 ```
 
-**Note:** The `dataset` and `artifacts` folders are created locally when setting up and training the project. They are not uploaded to this repository.
+**Note:** The `dataset` and `artifacts` folders are created locally during project setup and model training. They are not uploaded to this repository.
 
 ## Dataset
 
@@ -112,7 +112,7 @@ python train.py
 
 The Autoencoder learns patterns from normal transactions and calculates a reconstruction error threshold.
 
-The training process generates these files inside the `artifacts` folder:
+The training process generates the following files inside the `artifacts` folder:
 
 - `autoencoder.keras`
 - `scaler.pkl`

@@ -32,8 +32,9 @@ The project uses an Autoencoder neural network to learn patterns from normal tra
 
 ## Project Structure
 
+
 ```text
-FRAUD DETECTION USING AUTOENCODERS/
+Fraud-Detection-Using-Autoencoders/
 │
 ├── artifacts/
 │   ├── autoencoder.keras
@@ -43,14 +44,21 @@ FRAUD DETECTION USING AUTOENCODERS/
 ├── dataset/
 │   └── creditcard.csv
 │
-├── screenshots/
-│
 ├── app.py
 ├── eda.py
 ├── train.py
 ├── requirements.txt
-└── README.md
+├── .gitignore
+├── README.md
+│
+├── dashboard.png
+├── dataset.png
+├── fraud_results.png
+├── pie_chart.png
+├── error_graph.png
+└── confusion_matrix.png
 ```
+
 
 ## Dataset
 

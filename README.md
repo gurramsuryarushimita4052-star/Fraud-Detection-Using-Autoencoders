@@ -35,14 +35,6 @@ The project uses an Autoencoder neural network to learn patterns from normal tra
 ```text
 Fraud-Detection-Using-Autoencoders/
 │
-├── artifacts/
-│   ├── autoencoder.keras
-│   ├── scaler.pkl
-│   └── threshold.pkl
-│
-├── dataset/
-│   └── creditcard.csv
-│
 ├── app.py
 ├── eda.py
 ├── train.py
@@ -57,6 +49,8 @@ Fraud-Detection-Using-Autoencoders/
 ├── error_graph.png
 └── confusion_matrix.png
 ```
+
+**Note:** The `dataset` and `artifacts` folders are created locally when setting up and training the project. They are not uploaded to this repository.
 
 ## Dataset
 
@@ -103,31 +97,28 @@ pip install -r requirements.txt
 
 ## Model Training
 
-Run the training script:
+The dataset and trained model artifacts are not included in this GitHub repository.
+
+Follow these steps:
+
+1. Download `creditcard.csv` from Kaggle.
+2. Create a folder named `dataset` in the project directory.
+3. Place `creditcard.csv` inside the `dataset` folder.
+4. Run the training script:
 
 ```bash
 python train.py
 ```
 
-The Autoencoder learns patterns from normal credit card transactions and calculates a reconstruction error threshold.
+The Autoencoder learns patterns from normal transactions and calculates a reconstruction error threshold.
 
-The training process generates the following files inside the `artifacts` folder:
+The training process generates these files inside the `artifacts` folder:
 
 - `autoencoder.keras`
 - `scaler.pkl`
 - `threshold.pkl`
 
-### Important Note
-
-The dataset and trained model artifacts are not included in this GitHub repository.
-
-To run the project:
-
-1. Download the Credit Card Fraud Detection dataset from Kaggle.
-2. Create a `dataset` folder in the project directory.
-3. Place `creditcard.csv` inside the `dataset` folder.
-4. Install the required libraries using `pip install -r requirements.txt`.
-5. Run `python train.py` to train the model and generate the artifacts.
+These files are required to run the Streamlit application.
 
 ## Run Exploratory Data Analysis
 
@@ -153,27 +144,27 @@ Open the local URL displayed in the terminal to access the interactive dashboard
 
 ### 1. Streamlit Dashboard
 
-![Dashboard](dashboard.png)
+![Streamlit Dashboard](./dashboard.png)
 
 ### 2. Dataset Preview
 
-![Dataset](dataset.png)
+![Dataset Preview](./dataset.png)
 
 ### 3. Fraud Detection Results
 
-![Fraud Results](fraud_results.png)
+![Fraud Detection Results](./fraud_results.png)
 
 ### 4. Prediction Distribution
 
-![Pie Chart](pie_chart.png)
+![Prediction Distribution](./pie_chart.png)
 
 ### 5. Reconstruction Error Graph
 
-![Error Graph](error_graph.png)
+![Reconstruction Error Graph](./error_graph.png)
 
 ### 6. Confusion Matrix
 
-![Confusion Matrix](confusion_matrix.png)
+![Confusion Matrix](./confusion_matrix.png)
 
 ## Important Note
 
@@ -197,6 +188,8 @@ Evaluation metrics depend on the dataset and the evaluation procedure.
 
 Machine Learning and Artificial Intelligence Project.
 
-GitHub: https://github.com/gurramsuryarushimita4052-star
+**GitHub:**  
+https://github.com/gurramsuryarushimita4052-star
 
-LinkedIn: https://www.linkedin.com/in/gurram-s-b4a0032b6
+**LinkedIn:**  
+https://www.linkedin.com/in/gurram-s-b4a0032b6
